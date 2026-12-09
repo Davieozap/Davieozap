@@ -53,16 +53,3 @@ Desenvolvedor focado na construção de **sistemas web e desktop**, com interess
 
 ---
 
-## Estatísticas no GitHub
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Davieozap&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de Davi" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davieozap&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
-
----
-
-## Onde me encontrar
-
-[![GitHub](https://img.shields.io/badge/GitHub-Davieozap-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Davieozap)
-[![X](https://img.shields.io/badge/X-@davigcastro-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/davigcastro)
