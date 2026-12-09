@@ -40,7 +40,7 @@ Desenvolvedor focado na construção de **sistemas web e desktop**, com interess
 ## Formação & Certificações
 
 * **Bacharelado em Engenharia de Software** — Universidade Federal do Ceará (UFC), Campus de Russas *(em andamento)*
-* **Suporte Técnico em Tecnologia da Informação (100h)** — Dell Lead / IDESCO (Universidade Estadual do Ceará - UECE) *(Hardware, Sistemas Operacionais, Redes e Servidores Windows/Linux)*
+* **Suporte Técnico em Tecnologia da Informação ** — Dell Lead / IDESCO (Universidade Estadual do Ceará - UECE) *(Hardware, Sistemas Operacionais, Redes e Servidores Windows/Linux)*
 * **AWS Training** — Fundamentos de Computação em Nuvem
 * **Cisco Networking Academy** — Introdução ao Cisco Packet Tracer
 * **Organização de Eventos** — Equipe organizadora da VIII SESCOMP (UFC Campus de Russas)
