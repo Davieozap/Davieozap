@@ -1,6 +1,5 @@
 # Davi Girão Castro
 
-> *"Hello there."* — Obi-Wan Kenobi
 
 Estudante de **Engenharia de Software** na **Universidade Federal do Ceará (UFC) — Campus de Russas**, morando em **Morada Nova, CE**.
 
